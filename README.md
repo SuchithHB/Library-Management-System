@@ -16,6 +16,4 @@ A robust, production-ready RESTful backend application built with **Java 17** an
 
 ---
 
-## 🏗️ System Architecture
 
-The application follows a clean, modular **Layered Architecture (Controller – Service – Repository)** to ensure strong separation of concerns, maintainability, and scalability:
